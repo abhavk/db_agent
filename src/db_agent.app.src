@@ -1,0 +1,10 @@
+{application, db_agent,
+ [{description, "Natural-language -> SQL agent over a caller-supplied query function"},
+  {vsn, "0.1.0"},
+  {registered, []},
+  {applications, [kernel, stdlib, erlangchain]},
+  {env, []},
+  {modules, []},
+  {licenses, ["MIT"]},
+  {links, [{"GitHub", "https://github.com/you/db_agent"}]}
+ ]}.
