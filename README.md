@@ -60,7 +60,7 @@ A `QueryFun` takes one SQL string and returns either:
 | `db_agent`   | the tool-use loop and prompts (`answer/2,3`, `edit/2,3`)       |
 
 The LLM client (`llm`) and JSON codec (`json_util`) live in the separate
-[`erlangchain`](https://github.com/you/erlangchain) library, which `db_agent`
+[`erlangchain`](https://github.com/abhavk/erlangchain) library, which `db_agent`
 depends on. `erlangchain` has no third-party dependencies — only OTP `inets` +
 `ssl` for HTTP.
 
@@ -69,7 +69,7 @@ depends on. `erlangchain` has no third-party dependencies — only OTP `inets` +
 ```erlang
 %% rebar.config — db_agent pulls in erlangchain transitively
 {deps, [
-    {db_agent, {git, "https://github.com/you/db_agent.git", {tag, "0.1.0"}}}
+    {db_agent, {git, "https://github.com/abhavk/db_agent.git", {tag, "0.1.0"}}}
 ]}.
 ```
 
